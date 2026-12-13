@@ -6,11 +6,11 @@ workflows:
     '.github/workflows/ci.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
-        - 'psf/black@26.10.1'
+        - 'psf/black@26.12.0'
     '.github/workflows/pr.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
-        - 'psf/black@26.10.1'
+        - 'psf/black@26.12.0'
     '.github/workflows/pr_label.yaml': []
 dependencies:
     'actions/checkout@v7.0.1':
@@ -23,8 +23,8 @@ dependencies:
         commit: 'sha1-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
         owner_id: 44036562
         repo_id: 192625525
-    'psf/black@26.10.1':
-        ref: '26.10.1'
-        commit: 'sha1-258e7dbf348bc23cb70b8cdf693481c04634ebcc'
+    'psf/black@26.12.0':
+        ref: '26.12.0'
+        commit: 'sha1-d90b523343f036139c25bec90a5f3cc13945b33f'
         owner_id: 50630501
         repo_id: 125266328
